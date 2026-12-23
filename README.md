@@ -20,7 +20,9 @@ Industrial Automation Engineer focused on designing, developing, troubleshooting
 - Automation Project Management
 
 ## 🛠️ Featured Projects
-[ IN PROGRESS ]
+[Modular Packaging Line](https://github.com/murilodioliveira/modular-packaging-line)
+[Industry 4.0](https://github.com/murilodioliveira/Industry4.0)
+[ICS Toolbox](https://github.com/murilodioliveira/ICS_toolbox)
 
 
 ## 📫 Let's connect?
