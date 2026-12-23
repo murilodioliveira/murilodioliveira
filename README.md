@@ -1,4 +1,4 @@
-# Hi, I'm an Industrial Automation Engineer !
+# Hi, I'm an Controls Engineer !
 ``` CONTROLS ENGINEER | ROCKWELL AUTOMATION ```
 
 Industrial Automation Engineer focused on designing, developing, troubleshooting, and improving industrial control systems.
